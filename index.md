@@ -71,6 +71,7 @@ Currently, I am a Research Fellow at the Bayes Centre, University of Edinburgh, 
 
 ## News
 
+- **[2026-12]** Invited talk on "Building Efficient LLM Agents: Experience, Memory, and Context Reuse" at Université Paris-Saclay, hosted by Eve Sauvage and Cyril Grouin.
 - **[2026-11]** Joined the Department of Linguistics at UCL as module lead for [Advanced Computational Linguistics (PLIN0072)](https://www.ucl.ac.uk/module-catalogue/modules/advanced-computational-linguistics-PLIN0072), 2026-2027.
 - **[2026-10]** I am honored to serve as an Area Chair for ICML 2027!
 - **[2026-10]** Two invited talks at the University of Oxford: "[From Preference to Experience: Reward-Guided Learning for Physical Intelligence](/talks/reward-guided-learning/)" and "[Trust, Memory, and Reuse: Three Safety Primitives for Agent Systems](/talks/agent-safety-primitives/)".

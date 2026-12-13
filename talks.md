@@ -10,6 +10,7 @@ permalink: /talks/
 
 <ul style="margin:0 0 5px;">
 
+<li>Presented "<b>Building Efficient LLM Agents: Experience, Memory, and Context Reuse</b>" at Université Paris-Saclay, France, invited by Eve Sauvage and Cyril Grouin. <em>Dec 2026</em></li>
 <li>Presented "<a href="{{ site.baseurl }}/talks/reward-guided-learning/"><b>From Preference to Experience: Reward-Guided Learning for Physical Intelligence</b></a>" at the University of Oxford, Oxford, UK. <em>Oct 2026</em></li>
 <li>Presented "<a href="{{ site.baseurl }}/talks/agent-safety-primitives/"><b>Trust, Memory, and Reuse: Three Safety Primitives for Agent Systems</b></a>" at the University of Oxford, Oxford, UK. <em>Oct 2026</em></li>
 <li>Presented "<b>Large Discovery Model and Geoscience</b>" at the 3rd International Symposium on Deep Underground Science and Engineering, Glasgow, UK. <em>Aug 2026</em></li>
