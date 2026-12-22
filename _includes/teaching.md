@@ -27,6 +27,14 @@
     </div>
 </div>
 
+<div class="hl-group">🤝 Mentoring</div>
+<p style="margin:0 0 4px;">I have mentored the following students, including through the series of projects with Li Auto:</p>
+<ul style="margin:0 0 10px;">
+  <li><b>Luoyang Sun</b>: first author of <a href="https://arxiv.org/abs/2602.10377">Dancing in Fetters</a> (NeurIPS 2026), <a href="https://arxiv.org/abs/2609.13984">How to Build an Efficient VLA</a> (CoRL 2026), and <a href="https://arxiv.org/abs/2506.17286">GTA</a>.</li>
+  <li><b>Siting Wang</b>: first author of <a href="https://arxiv.org/abs/2507.07610">SpatialViz-Bench</a> (ICLR 2026), <a href="https://arxiv.org/abs/2603.02083">π-StepNFT</a>, and <a href="https://arxiv.org/abs/2612.20948">R²-WAM</a>.</li>
+  <li><a href="https://jhw5981.github.io/"><b>Huawei Ji</b></a>: first author of BIND-VLA (ICLR 2027), <a href="https://arxiv.org/abs/2604.15188">VisPCO</a> (ACL 2026), and <a href="https://arxiv.org/abs/2409.10016">AceParse</a> (ICASSP 2025), and co-author of <a href="https://arxiv.org/abs/2612.20948">R²-WAM</a>.</li>
+</ul>
+
 <div class="hl-group">🎓 Teaching Assistant</div>
 <ul style="margin:0 0 5px;">
   <li><a href="https://www.cdeng.net/EE447-Supplementary-Materials/">Mobile Networks (EE447)</a>, Shanghai Jiao Tong University.</li>

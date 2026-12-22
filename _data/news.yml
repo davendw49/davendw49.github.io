@@ -1,0 +1,93 @@
+# All news items, newest first. Add a new item at the TOP.
+# The homepage shows the first 10; the /news/ page shows all of them.
+# "text" is Markdown, so links work as usual.
+
+- date: "2026-12"
+  text: "1 paper accepted by KDD 2027, 1 paper accepted by AAAI 2027, and 1 paper accepted by ICLR 2027 (BIND-VLA)!"
+
+- date: "2026-12"
+  text: "Invited talk on \"Building Efficient LLM Agents: Experience, Memory, and Context Reuse\" at Université Paris-Saclay, hosted by Eve Sauvage and Cyril Grouin."
+
+- date: "2026-11"
+  text: "Joined the Department of Linguistics at UCL as module lead for [Advanced Computational Linguistics (PLIN0072)](https://www.ucl.ac.uk/module-catalogue/modules/advanced-computational-linguistics-PLIN0072), 2026-2027."
+
+- date: "2026-10"
+  text: "I am honored to serve as an Area Chair for ICML 2027!"
+
+- date: "2026-10"
+  text: "Two invited talks at the University of Oxford: \"[From Preference to Experience: Reward-Guided Learning for Physical Intelligence](/talks/reward-guided-learning/)\" and \"[Trust, Memory, and Reuse: Three Safety Primitives for Agent Systems](/talks/agent-safety-primitives/)\"."
+
+- date: "2026-09"
+  text: "I am honored to serve as an Area Chair for ICLR 2027!"
+
+- date: "2026-09"
+  text: "[*Dancing in Fetters*](https://arxiv.org/abs/2602.10377), our hardware co-design scaling law for on-device LLMs, is accepted by NeurIPS 2026!"
+
+- date: "2026-09"
+  text: "[*RooflineBench*](https://arxiv.org/abs/2602.11506) is accepted by DAI 2026!"
+
+- date: "2026-09"
+  text: "[*EffVLA*](https://arxiv.org/abs/2609.13984) is accepted by CoRL 2026!"
+
+- date: "2026-08"
+  text: "Invited talk on \"Large Discovery Model and Geoscience\" at the 3rd International Symposium on Deep Underground Science and Engineering in Glasgow!"
+
+- date: "2026-04"
+  text: "2 papers accepted by ACL Main Conference 2026, 2 papers accepted by ICLR 2026 (incl. [*SpatialViz-Bench*](https://arxiv.org/abs/2507.07610)), and [*ContextPilot*](https://arxiv.org/abs/2511.03475) accepted by MLSys 2026!"
+
+- date: "2026-04"
+  text: "I hosted an academic workshop at the Bayes Centre, University of Edinburgh, titled \"Edge AI Agent Workshop\", where I also delivered a talk on \"Efficient AI Agent on the Edge\"."
+
+- date: "2026-03"
+  text: "Invited show on [NiklasOPF Podcast](https://www.youtube.com/@niklasopf), sharing \"PLM: Peripheral Language Model\" and \"Hardware co-Design Scaling Law\"!"
+
+- date: "2026-02"
+  text: "Invited talk on \"Efficient LLM on the Edge\" at the [Cardiff NLP Group seminar](https://cardiffnlp.github.io/event/2026-02-05/) in Cardiff University!"
+
+- date: "2025-12"
+  text: "Invited talk on \"Efficient Physical AI and Beyond\" at Li Auto AI Sharing seminar!"
+
+- date: "2025-10"
+  text: "Invited talk on \"Efficient Geoscience AI Agent System\" on [Yunlong Lake Forum 2025](http://www.yunlonglab.ac.cn/info/1032/1144.htm) in Xuzhou!"
+
+- date: "2025-06"
+  text: "Invited talk on \"PLM: Peripheral Language Model\" on RLChina Roundtable Discussion!"
+
+- date: "2025-01"
+  text: "Invited talk about \"GeoAI with LLM\" in University of Leeds, Leeds, UK!"
+
+- date: "2024-12"
+  text: "Invited talk about \"Boosting Scientific discovery in the Earth sciences via Large Language Model Agent\" in Yunlong Lake-Loch Lomond Symposium 24 at University of Strathclyde, Glasgow, UK!"
+
+- date: "2024-12"
+  text: "Our Paper \"AceParse: A Comprehensive Dataset with Diverse Structured Texts for Academic Literature Parsing\" has been accepted by ICASSP 2025!"
+
+- date: "2024-10"
+  text: "Organized talk about \"Advanced Techniques for LLM\" and tutorial about \"Full Stack Practice of LLM Training\" in RLChina 24, Guangzhou, China! The material of the tutorial is on [GitHub](https://github.com/davendw49/llm_training_full_stack)."
+
+- date: "2024-07"
+  text: "Our Paper \"A Language Model as a Design Assistant for UI Design Recommendation and Evaluation\" has been accepted by ECAI 2024!"
+
+- date: "2024-06"
+  text: "Invited talk at \"AI-Based Future IoT Technologies and Services 2024 Workshop\" in Jeju, Korea!"
+
+- date: "2024-04"
+  text: "Our Paper \"DS-Agent: Automated Data Science by Empowering Large Language Models with Case-Based Reasoning\" has been accepted by ICML 2024!"
+
+- date: "2024-02"
+  text: "Attending TEDxNYUShanghai Salon with the theme of \"Going Meta\", I gave a TED talk \"Thinking Outside the Code\"!"
+
+- date: "2024-02"
+  text: "3 Papers about AI for Geoscience are accepted by EGU 2024!"
+
+- date: "2024-01"
+  text: "GeoGalactica, A Scientific Large Language Model in Geoscience is open-sourced on [geobrain-ai/geogalactica](https://github.com/geobrain-ai/geogalactica)! The technical report is on [arXiv:2401.00434](https://arxiv.org/abs/2401.00434)!"
+
+- date: "2023-11"
+  text: "Our paper \"RWE: A Random Walk Based Graph Entropy for the Structural Complexity of Directed Networks\" has been accepted by TNSE!"
+
+- date: "2023-10"
+  text: "Our paper \"Learning A Foundation Language Model for Geoscience Knowledge Understanding and Utilization\" (The K2) has been accepted by WSDM-2024!"
+
+- date: "2023-10"
+  text: "Our paper \"Enhancing Uncertainty-Based Hallucination Detection with Stronger Focus\" has been accepted by EMNLP-2023!"

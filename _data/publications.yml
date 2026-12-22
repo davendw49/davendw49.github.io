@@ -20,6 +20,19 @@ main:
   #   bibtex: https://class-il.mpi-inf.mpg.de/mnemonics/
   #   notes: Oral Presentation
   #   image: ./assets/img/teaser_example.png
+  # TODO: add a pdf link once the paper is public
+  - title: "When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models (BIND-VLA)"
+    topics: "Robotics · VLA"
+    authors: Huawei Ji, Yuanhao Sun, Siting Wang, Lei Ren, Kun Zhan, Xie Yan, Yuhui Wan, Cheng Deng<sup>*</sup>
+    conference_short: ICLR 2027
+    conference: International Conference on Learning Representations, 2027.
+
+  - title: "R²-WAM: Functional Reuse and Refinement of Historical Adaptations for World-Action Models"
+    topics: "Robotics · World-Action Models"
+    authors: Siting Wang, Minnan Pei, Huawei Ji, Xinyu Cui, Lei Ren, Kun Zhan, Xie Yan, Yuhui Wan, Haifeng Zhang, Jun Wang, Cheng Deng<sup>*</sup>
+    conference_short: Preprint
+    pdf: https://arxiv.org/abs/2612.20948
+
   - title: "How to Build an Efficient VLA: A Design Space Study for Modular Vision-Language-Action Models"
     topics: "Robotics · VLA"
     authors: Luoyang Sun, Guoyang Xia, Fengfa Li, Lei Ren, Xinyu Cui, Haifeng Zhang, Fangxiang Feng, Kaike Zhang, Kun Zhan, Xie Yan, Jun Wang, Cheng Deng<sup>*</sup>

@@ -1,13 +1,13 @@
 # Basic Information 
 title: Cheng DENG (Daven)
-position: Research Fellow
-affiliation: Bayes Centre, CSE, University of Edinburgh
+position: Senior Research Fellow
+affiliation: SOFAIR Lab, University College London
 email: davendw49 (at) gmail.com
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: Cheng Deng, Daven Deng, efficient machine learning, edge AI, on-device LLM, AI agents, hardware-software co-design, University of Edinburgh
-description: Cheng DENG (Daven) is a Research Fellow at the Bayes Centre, University of Edinburgh, working on efficient machine learning and deployable AI systems for edge and on-device intelligence.
+keywords: Cheng Deng, Daven Deng, efficient machine learning, edge AI, on-device LLM, AI agents, hardware-software co-design, SOFAIR Lab, UCL, University College London
+description: Cheng DENG (Daven) is a Senior Research Fellow in the SOFAIR Lab at University College London (UCL), working on efficient machine learning and deployable AI systems for edge and on-device intelligence.
 canonical: https://www.cdeng.net/
 
 # Links 
@@ -39,6 +39,10 @@ font: "Serif" # or "Sans Serif"
 
 # Visitor counter in the footer (busuanzi, no account needed). Set to false to hide.
 visitor_counter: true
+
+# Link for the "Co-Design" label at the centre of the research Venn diagram.
+# Leave commented out until the post exists; then paste its URL here.
+# codesign_post: https://www.cdeng.net/note/your-post
 
 # MapMyVisitors visitor map at the bottom of the homepage.
 # Get the widget code for www.cdeng.net at https://mapmyvisitors.com, copy the token after "d=", and paste it here.

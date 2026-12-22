@@ -4,7 +4,7 @@
 set -euo pipefail
 
 echo "== GitHub stars"
-for r in davendw49/k2 geobrain-ai/geogalactica davendw49/gakg plm-team/PLM; do
+for r in davendw49/k2 geobrain-ai/geogalactica davendw49/gakg plm-team/PLM guosyjlu/DS-Agent davendw49/llm_training_full_stack; do
   curl -s "https://api.github.com/repos/$r" | python3 -c "
 import sys,json; d=json.load(sys.stdin)
 print(f\"  {'$r':32s} stars={d.get('stargazers_count')}  forks={d.get('forks_count')}  {d.get('message','')}\")"
