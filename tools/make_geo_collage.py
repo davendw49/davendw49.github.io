@@ -12,7 +12,7 @@ def font(sz):
         try: return ImageFont.truetype(p,sz)
         except Exception: pass
     return ImageFont.load_default()
-tiles=[('gakg/logo.png','CIKM 2021',60,560),('k2/k2.png','WSDM 2024',240,310),('geogal/geogal_blue.png','AI4X 2024',420,60)]
+tiles=[('gakg/logo.png','CIKM 2021',60,560),('k2/k2.png','WSDM 2024',240,310),('geogal/geogal_blue.png','AI4X 2026',420,60)]
 TW,TH=880,190
 d=ImageDraw.Draw(img); d.line([(x+TW//2,y+TH//2) for _,_,x,y in tiles],fill=(190,200,220,255),width=6)
 for path,venue,x,y in tiles:
