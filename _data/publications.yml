@@ -20,6 +20,13 @@ main:
   #   bibtex: https://class-il.mpi-inf.mpg.de/mnemonics/
   #   notes: Oral Presentation
   #   image: ./assets/img/teaser_example.png
+  - title: "MemoryCraft: How Retrieval Control Reshapes Agent Memory Performance and Cost"
+    topics: "Agents · Systems"
+    authors: Cheng Deng, Eve Sauvage, Danna Zheng, Wenyu Huang, Luo Mai, Mirella Lapata, Jeff Z. Pan
+    conference_short: Under Revision
+    code: https://github.com/MemoryCraft-Team/OpenMemorycraft
+    page: https://memorycraft-team.github.io/Memorycraft-Page/
+
   # TODO: add a pdf link once the paper is public
   - title: "When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models (BIND-VLA)"
     topics: "Robotics · VLA"
@@ -39,12 +46,6 @@ main:
     conference_short: CoRL 2026
     conference: Conference on Robot Learning, 2026.
     pdf: https://arxiv.org/abs/2609.13984
-
-  - title: "MemoryCraft: How Retrieval Control Reshapes Agent Memory Performance and Cost"
-    topics: "Agents · Systems"
-    authors: Cheng Deng, Eve Sauvage, Danna Zheng, Wenyu Huang, Luo Mai, Mirella Lapata, Jeff Z. Pan
-    conference_short: Under Revision
-    code: https://github.com/MemoryCraft-Team/OpenMemorycraft
 
   - title: "π-StepNFT: Wider Space Needs Finer Steps in Online RL for Flow-based VLAs"
     topics: "Robotics · VLA"

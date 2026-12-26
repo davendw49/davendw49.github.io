@@ -118,12 +118,12 @@ html{scroll-behavior:smooth;}
     </div>
     <div class="hl-card">
       <div class="hl-media-row">
+        <img class="hl-media" src="./img/memorycraft-platform.png" alt="MemoryCraft platform: memory systems and agent frameworks enter through adapters around a fixed execution protocol, with every model call metered" loading="lazy">
         <img class="hl-media" src="./img/contextpilot.png" alt="ContextPilot system overview" loading="lazy">
-        <img class="hl-media" src="./img/memorycraft.png" alt="MemoryCraft: token cost follows the turn count under harness-issued versus agent-issued retrieval" loading="lazy">
       </div>
-      <h3>ContextPilot <span class="hl-badge">MLSys 2026</span> &amp; MemoryCraft <span class="hl-badge">Under revision</span></h3>
-      <p>Long-context agents, from inference to memory: ContextPilot cuts prefill cost through context reuse, ordering, and deduplication; MemoryCraft is a controlled platform for evaluating agent memory systems jointly with their retrieval regimes, backbones, and token cost.</p>
-      <p class="hl-links"><a href="https://arxiv.org/abs/2511.03475" target="_blank">ContextPilot</a><a href="https://github.com/MemoryCraft-Team/OpenMemorycraft" target="_blank">MemoryCraft</a></p>
+      <h3>MemoryCraft <span class="hl-badge">Under revision</span> &amp; ContextPilot <span class="hl-badge">MLSys 2026</span></h3>
+      <p>Long-context agents, from memory to inference: MemoryCraft is a controlled evaluation platform for agent memory, running five memory systems in two agent frameworks with four models on the same 1,209 questions, and it shows how rankings shift when the agent, not the harness, issues retrieval; ContextPilot cuts prefill cost through context reuse, ordering, and deduplication.</p>
+      <p class="hl-links"><a href="https://github.com/MemoryCraft-Team/OpenMemorycraft" target="_blank">MemoryCraft Code</a><a href="https://memorycraft-team.github.io/Memorycraft-Page/" target="_blank">MemoryCraft Page</a><a href="https://arxiv.org/abs/2511.03475" target="_blank">ContextPilot</a></p>
     </div>
     <div class="hl-card">
       <img class="hl-media" src="./img/ds-agent.png" alt="DS-Agent case-based reasoning loop" loading="lazy">
