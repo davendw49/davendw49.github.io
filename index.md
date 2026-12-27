@@ -51,12 +51,12 @@ Currently, I am a Senior Research Fellow at UCL in the [SOFAIR Lab](https://www.
     <text class="lab" x="310" y="172">Systems</text>
   </a>
   <a href="{{ site.venn_links.efficient_llms | default: 'https://www.cdeng.net/note/' }}" target="_blank">
-    <text class="lab" x="220" y="302">Efficient LLMs &amp;</text>
-    <text class="lab" x="220" y="324">Domain Models</text>
+    <text class="lab" x="220" y="292">Efficient LLMs &amp;</text>
+    <text class="lab" x="220" y="314">Domain Models</text>
   </a>
-  {% if site.codesign_post %}<a href="{{ site.codesign_post }}" target="_blank">{% endif %}
-  <text class="core" x="220" y="213">Co-Design</text>
-  {% if site.codesign_post %}</a>{% endif %}
+  <a href="{{ site.venn_links.co_design | default: 'https://www.cdeng.net/note/' }}" target="_blank">
+    <text class="core" x="220" y="213">Co-Design</text>
+  </a>
 </svg>
 </div>
 

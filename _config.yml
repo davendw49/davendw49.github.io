@@ -40,16 +40,14 @@ font: "Serif" # or "Sans Serif"
 # Visitor counter in the footer (busuanzi, no account needed). Set to false to hide.
 visitor_counter: true
 
-# Blog links for the three circle labels in the research Venn diagram on the homepage.
+# Blog links for the labels in the research Venn diagram on the homepage:
+# the three circles and the "Co-Design" label at the centre.
 # Each opens the blog home until you point it at a specific post or tag page.
 venn_links:
-  efficient_llms: https://www.cdeng.net/note/
-  agent_memory: https://www.cdeng.net/note/
   physical_ai: https://www.cdeng.net/note/
-
-# Link for the "Co-Design" label at the centre of the research Venn diagram.
-# Leave commented out until the post exists; then paste its URL here.
-# codesign_post: https://www.cdeng.net/note/your-post
+  agent_memory: https://www.cdeng.net/note/
+  efficient_llms: https://www.cdeng.net/note/
+  co_design: https://www.cdeng.net/note/
 
 # MapMyVisitors visitor map at the bottom of the homepage.
 # Get the widget code for www.cdeng.net at https://mapmyvisitors.com, copy the token after "d=", and paste it here.
